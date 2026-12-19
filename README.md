@@ -10,7 +10,7 @@ It contains the co-installable `com.bilingify.readest.fdroid` variant, not the G
 ## Publish an update
 
 1. Build and sign the variant from the `fdroid` source branch with the same Android signing key.
-2. Create a non-prerelease GitHub Release with a new `fdroid-v*` tag and attach the APK.
+2. Create a non-prerelease GitHub Release with a new `fdroid-v*` tag and attach the APK. The fork's upstream release workflow skips this tag prefix.
 3. Run **Actions → Publish F-Droid repository → Run workflow** on `fdroid-repo`.
 
 The workflow checks the APK package name and signing certificate, signs the repository index with `FDROID_REPO_KEYSTORE_*` Actions secrets, and deploys it to GitHub Pages. Keep offline backups of both the APK signing key and the separate repository signing key. Changing either key later requires users to reinstall the app or add the repository again.
