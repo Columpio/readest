@@ -1,0 +1,16 @@
+Categories:
+  - Reading
+License: AGPL-3.0-or-later
+AuthorName: Readest
+AuthorWebSite: https://readest.com
+WebSite: https://readest.com
+SourceCode: https://github.com/Columpio/readest/tree/fdroid
+IssueTracker: https://github.com/Columpio/readest/issues
+Changelog: https://github.com/Columpio/readest/releases
+AutoName: Readest F-Droid
+Summary: A co-installable, unofficial Readest build
+Description: >-
+  Readest is an open-source ebook reader. This unofficial variant uses the
+  separate com.bilingify.readest.fdroid application ID, so it can be installed
+  alongside the Google Play edition without replacing it. The APK is served
+  unchanged from the matching Columpio/readest GitHub release.

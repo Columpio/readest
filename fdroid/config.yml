@@ -1,0 +1,13 @@
+repo_url: https://columpio.github.io/readest/repo
+repo_name: Columpio Readest F-Droid
+repo_description: >-
+  Unofficial co-installable Readest builds for F-Droid-compatible clients.
+  APKs are downloaded from Columpio/readest GitHub Releases and keep their
+  original signatures.
+repo_icon: icon.png
+repo_keyalias: fdroidrepo
+keystore: keystore.p12
+keystorepass: { env: FDROID_REPO_KEYSTORE_PASSWORD }
+keypass: { env: FDROID_REPO_KEYSTORE_PASSWORD }
+keydname: CN=Columpio Readest F-Droid Repository, O=Columpio
+archive_older: 0
